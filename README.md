@@ -1,26 +1,41 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/marcogll/mg_data_storage/refs/heads/main/soul23/logo/soul23_logo.svg" width="110" alt="Soul23">
+  <a href="https://soul23.mx">
+    <picture>
+      <source
+        media="(prefers-color-scheme: dark)"
+        srcset="https://raw.githubusercontent.com/marcogll/mg_data_storage/refs/heads/main/soul23/logo/soul23_logo_wh.png">
+      <source
+        media="(prefers-color-scheme: light)"
+        srcset="https://raw.githubusercontent.com/marcogll/mg_data_storage/refs/heads/main/soul23/logo/soul23_logo_blk.png">
+      <img
+        src="https://raw.githubusercontent.com/marcogll/mg_data_storage/refs/heads/main/soul23/logo/soul23_logo_blk.png"
+        width="110"
+        alt="Soul:23">
+    </picture>
+  </a>
 </p>
 
 <h1 align="center">Fresha Sales Report Bot</h1>
 
 <p align="center">
-  Automatización para la descarga y procesamiento de reportes de ventas en Fresha 🤖
+  Automatización para la descarga y procesamiento de reportes de ventas en Fresha.
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Node.js-3a3a3a?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
-  <img src="https://img.shields.io/badge/Playwright-3a3a3a?style=flat-square&logo=playwright&logoColor=white" alt="Playwright">
-  <img src="https://img.shields.io/badge/JavaScript-3a3a3a?style=flat-square&logo=javascript&logoColor=white" alt="JS">
-  <img src="https://img.shields.io/badge/Telegram-3a3a3a?style=flat-square&logo=telegram&logoColor=white" alt="Telegram">
-  <img src="https://img.shields.io/badge/n8n-3a3a3a?style=flat-square&logo=n8n&logoColor=white" alt="n8n">
+  <img src="https://img.shields.io/badge/Node.js-3a3a3a?style=flat-square&logo=nodedotjs&logoColor=white">
+  <img src="https://img.shields.io/badge/Playwright-3a3a3a?style=flat-square&logo=playwright&logoColor=white">
+  <img src="https://img.shields.io/badge/JavaScript-3a3a3a?style=flat-square&logo=javascript&logoColor=white">
+  <img src="https://img.shields.io/badge/Telegram-3a3a3a?style=flat-square&logo=telegram&logoColor=white">
+  <img src="https://img.shields.io/badge/n8n-3a3a3a?style=flat-square&logo=n8n&logoColor=white">
 </p>
 
 ---
 
-# Fresha Sales Report Bot
+## Description
 
-Bot automatizado para descargar reportes de ventas de Fresha usando Playwright con sesiones persistentes y manejo de 2FA por SMS.
+Automatización para la descarga y procesamiento de reportes de ventas en Fresha: descarga automatizada con Playwright, procesamiento de datos y envío de reportes por Telegram e integración con n8n.
+
+Construido con Node.js y JavaScript.
 
 ## Características
 
