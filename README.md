@@ -17,6 +17,9 @@
 
 <h1 align="center">Fresha Sales Report Bot</h1>
 
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 <p align="center">
   Automatización para la descarga y procesamiento de reportes de ventas en Fresha.
 </p>
